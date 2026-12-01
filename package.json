@@ -1,0 +1,32 @@
+{
+    "name": "dark-monokai",
+    "displayName": "Dark Monokai",
+    "description": "Classic Visual Studio Dark with customized Monokai syntax colors, italic parameters, and lime green accents.",
+    "version": "1.0.0",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "icon": "icon.png",
+    "keywords": [
+        "dark theme",
+        "monokai",
+        "syntax highlighting"
+    ],
+    "galleryBanner": {
+        "color": "#1E1E1E",
+        "theme": "dark"
+    },
+    "contributes": {
+        "themes": [
+            {
+                "label": "Dark Monokai",
+                "uiTheme": "vs-dark",
+                "path": "./themes/dark-monokai.json"
+            }
+        ]
+    }
+}
