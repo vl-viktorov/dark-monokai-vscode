@@ -17,7 +17,6 @@
 		"button.separator": "#507800",
 		"checkbox.border": "#6B6B6B",
 		"editor.foreground": "#E3E3E3",
-		"editor.inactiveSelectionBackground": "#3A3D41",
 		"editor.selectionBackground": "#42542A",
 		"editor.selectionHighlightBackground": "#C9DFA126",
 		"editorGroupHeader.connectedTabsBackground": "#303031",
